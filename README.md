@@ -86,9 +86,7 @@ The complete implementation and documentation is available here:
 
 
 
-\[Cybersecurity Home Lab Documentation](./cybersecurity%20home%20lab%20documentation.pdf)
-
-
+\[Cybersecurity Home Lab Documentation](./cybersecurity-home-lab-documentation.pdf)
 
 \## Disclaimer
 
